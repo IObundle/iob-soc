@@ -28,6 +28,7 @@ pc-emul-run:
 	nix-shell --run "make clean setup && make -C ../$(CORE)_V$(VERSION)/ pc-emul-run"
 
 pc-emul-test:
+	-sh r404_probe.sh || true
 	nix-shell --run "make clean setup && make -C ../$(CORE)_V$(VERSION)/ pc-emul-run"
 
 sim-run:
